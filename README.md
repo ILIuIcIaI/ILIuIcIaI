@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: 2 weeks ago, projects: 3, releases: 22, commits: 80, downloads: 67, releases this month: 8, on github for: 36 days"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 3, releases: 23, commits: 82, downloads: 71, releases this month: 9, on github for: 37 days"></a>
 <!-- stats:end -->
 
 <br><br>
@@ -29,9 +29,9 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ILIuIcIaI/Call-of-Duty-Black-Warfare-69"><img src="assets/projects/black-warfare.jpg" alt="Call of Duty Black Warfare 69"></a>
 <h3><a href="https://github.com/ILIuIcIaI/Call-of-Duty-Black-Warfare-69">Call of Duty Black Warfare 69</a></h3>
-<img src="assets/badges/call-of-duty-black-warfare-69-version.svg" alt="version: v0.8.0">
-<img src="assets/badges/call-of-duty-black-warfare-69-downloads.svg" alt="downloads: 60">
-<img src="assets/badges/call-of-duty-black-warfare-69-updated.svg" alt="updated: 2 weeks ago">
+<img src="assets/badges/call-of-duty-black-warfare-69-version.svg" alt="version: v0.8.1">
+<img src="assets/badges/call-of-duty-black-warfare-69-downloads.svg" alt="downloads: 64">
+<img src="assets/badges/call-of-duty-black-warfare-69-updated.svg" alt="updated: today">
 <img src="assets/badges/call-of-duty-black-warfare-69-runs-on.svg" alt="runs on: Windows · Browser">
 </td>
 </tr>
