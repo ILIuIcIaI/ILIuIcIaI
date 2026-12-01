@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: yesterday, projects: 3, releases: 23, commits: 82, downloads: 71, releases this month: 0, on github for: 38 days"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 4, releases: 24, commits: 83, downloads: 71, releases this month: 1, on github for: 38 days"></a>
 <!-- stats:end -->
 
 <br><br>
@@ -27,12 +27,11 @@
 <img src="assets/badges/grappling-hook-prototype-runs-on.svg" alt="runs on: Browser">
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/ILIuIcIaI/Call-of-Duty-Black-Warfare-69"><img src="assets/projects/black-warfare.jpg" alt="Call of Duty Black Warfare 69"></a>
-<h3><a href="https://github.com/ILIuIcIaI/Call-of-Duty-Black-Warfare-69">Call of Duty Black Warfare 69</a></h3>
-<img src="assets/badges/call-of-duty-black-warfare-69-version.svg" alt="version: v0.8.1">
-<img src="assets/badges/call-of-duty-black-warfare-69-downloads.svg" alt="downloads: 64">
-<img src="assets/badges/call-of-duty-black-warfare-69-updated.svg" alt="updated: yesterday">
-<img src="assets/badges/call-of-duty-black-warfare-69-runs-on.svg" alt="runs on: Windows · Browser">
+<a href="https://github.com/ILIuIcIaI/smash-portable"><img src="assets/projects/smash-portable.jpg" alt="Smash Portable"></a>
+<h3><a href="https://github.com/ILIuIcIaI/smash-portable">Smash Portable</a></h3>
+<img src="assets/badges/smash-portable-version.svg" alt="version: v1.0.0">
+<img src="assets/badges/smash-portable-updated.svg" alt="updated: today">
+<img src="assets/badges/smash-portable-runs-on.svg" alt="runs on: Windows">
 </td>
 </tr>
 </table>
