@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 4, releases: 24, commits: 83, downloads: 71, releases this month: 1, on github for: 38 days"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 4, releases: 24, commits: 84, downloads: 71, releases this month: 1, on github for: 38 days"></a>
 <!-- stats:end -->
 
 <br><br>
@@ -20,11 +20,11 @@
 <img src="assets/badges/darkhour-runs-on.svg" alt="runs on: Windows">
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/ILIuIcIaI/enterhaken-prototyp"><img src="assets/projects/grappling-hook.jpg" alt="Grappling Hook Prototype"></a>
-<h3><a href="https://github.com/ILIuIcIaI/enterhaken-prototyp">Grappling Hook Prototype</a></h3>
-<img src="assets/badges/grappling-hook-prototype-version.svg" alt="version: v0.8.0">
-<img src="assets/badges/grappling-hook-prototype-updated.svg" alt="updated: 4 weeks ago">
-<img src="assets/badges/grappling-hook-prototype-runs-on.svg" alt="runs on: Browser">
+<a href="https://github.com/ILIuIcIaI/Enterhaken"><img src="assets/projects/enterhaken.jpg" alt="Enterhaken"></a>
+<h3><a href="https://github.com/ILIuIcIaI/Enterhaken">Enterhaken</a></h3>
+<img src="assets/badges/enterhaken-version.svg" alt="version: v0.8.0">
+<img src="assets/badges/enterhaken-updated.svg" alt="updated: today">
+<img src="assets/badges/enterhaken-runs-on.svg" alt="runs on: Browser">
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ILIuIcIaI/smash-portable"><img src="assets/projects/smash-portable.jpg" alt="Smash Portable"></a>
