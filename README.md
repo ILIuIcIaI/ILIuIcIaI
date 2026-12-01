@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 4, releases: 24, commits: 86, downloads: 71, releases this month: 1, on github for: 38 days"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: today, projects: 4, releases: 24, commits: 87, downloads: 71, releases this month: 1, on github for: 38 days"></a>
 <!-- stats:end -->
 
 <br><br>
@@ -22,9 +22,9 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ILIuIcIaI/Enterhaken"><img src="assets/projects/enterhaken.jpg" alt="Enterhaken"></a>
 <h3><a href="https://github.com/ILIuIcIaI/Enterhaken">Enterhaken</a></h3>
-<img src="assets/badges/enterharken-version.svg" alt="version: v0.8.0">
-<img src="assets/badges/enterharken-updated.svg" alt="updated: today">
-<img src="assets/badges/enterharken-runs-on.svg" alt="runs on: Browser">
+<img src="assets/badges/enterhaken-version.svg" alt="version: v0.8.0">
+<img src="assets/badges/enterhaken-updated.svg" alt="updated: today">
+<img src="assets/badges/enterhaken-runs-on.svg" alt="runs on: Browser">
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/ILIuIcIaI/smash-portable"><img src="assets/projects/smash-portable.jpg" alt="Smash Portable"></a>
