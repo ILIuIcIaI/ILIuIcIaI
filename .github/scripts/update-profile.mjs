@@ -13,7 +13,7 @@ const USER = 'ILIuIcIaI';
 
 const GAMES = [
   { title: 'DarkHour', repo: 'DarkHour', image: 'darkhour.jpg', runsOn: 'Windows' },
-  { title: 'Enterhaken', repo: 'Enterhaken', image: 'enterhaken.jpg', runsOn: 'Browser' },
+  { title: 'Enterharken', repo: 'Enterharken', image: 'enterharken.jpg', runsOn: 'Browser' },
   { title: 'Smash Portable', repo: 'smash-portable', image: 'smash-portable.jpg', runsOn: 'Windows' },
 ];
 

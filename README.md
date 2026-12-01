@@ -20,8 +20,8 @@
 <img src="assets/badges/darkhour-runs-on.svg" alt="runs on: Windows">
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/ILIuIcIaI/Enterhaken"><img src="assets/projects/enterhaken.jpg" alt="Enterhaken"></a>
-<h3><a href="https://github.com/ILIuIcIaI/Enterhaken">Enterhaken</a></h3>
+<a href="https://github.com/ILIuIcIaI/Enterharken"><img src="assets/projects/enterharken.jpg" alt="Enterharken"></a>
+<h3><a href="https://github.com/ILIuIcIaI/Enterharken">Enterharken</a></h3>
 <img src="assets/badges/enterhaken-version.svg" alt="version: v0.8.0">
 <img src="assets/badges/enterhaken-updated.svg" alt="updated: today">
 <img src="assets/badges/enterhaken-runs-on.svg" alt="runs on: Browser">
