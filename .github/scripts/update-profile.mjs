@@ -14,7 +14,7 @@ const USER = 'ILIuIcIaI';
 const GAMES = [
   { title: 'DarkHour', repo: 'DarkHour', image: 'darkhour.jpg', runsOn: 'Windows' },
   { title: 'Grappling Hook Prototype', repo: 'enterhaken-prototyp', image: 'grappling-hook.jpg', runsOn: 'Browser' },
-  { title: 'Call of Duty Black Warfare 69', repo: 'Call-of-Duty-Black-Warfare-69', image: 'black-warfare.jpg', runsOn: 'Windows · Browser' },
+  { title: 'Smash Portable', repo: 'smash-portable', image: 'smash-portable.jpg', runsOn: 'Windows' },
 ];
 
 // red = the jacket in the banner GIF (most frequent jacket colour, measured over all frames)
