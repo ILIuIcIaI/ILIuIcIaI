@@ -23,7 +23,7 @@
 <a href="https://github.com/ILIuIcIaI/Enterhaken"><img src="assets/projects/enterhaken.jpg" alt="Enterhaken"></a>
 <h3><a href="https://github.com/ILIuIcIaI/Enterhaken">Enterhaken</a></h3>
 <img src="assets/badges/enterhaken-version.svg" alt="version: v0.8.0">
-<img src="assets/badges/enterhaken-updated.svg" alt="updated: 9 days ago">
+<img src="assets/badges/enterhaken-updated.svg" alt="updated: 10 days ago">
 <img src="assets/badges/enterhaken-runs-on.svg" alt="runs on: Browser">
 </td>
 <td width="33%" valign="top">
