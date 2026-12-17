@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: 11 days ago, projects: 5, releases: 25, commits: 93, downloads: 90, releases this month: 2, on github for: 54 days"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: 12 days ago, projects: 5, releases: 25, commits: 93, downloads: 91, releases this month: 2, on github for: 54 days"></a>
 <!-- stats:end -->
 
 <br><br>
@@ -31,7 +31,7 @@
 <h3><a href="https://github.com/ILIuIcIaI/smash-portable">Smash Portable</a></h3>
 <img src="assets/badges/smash-portable-version.svg" alt="version: v1.0.0">
 <img src="assets/badges/smash-portable-downloads.svg" alt="downloads: 1">
-<img src="assets/badges/smash-portable-updated.svg" alt="updated: 11 days ago">
+<img src="assets/badges/smash-portable-updated.svg" alt="updated: 12 days ago">
 <img src="assets/badges/smash-portable-runs-on.svg" alt="runs on: Windows">
 </td>
 </tr>
