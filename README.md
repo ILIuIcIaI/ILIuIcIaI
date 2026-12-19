@@ -31,7 +31,7 @@
 <h3><a href="https://github.com/ILIuIcIaI/smash-portable">Smash Portable</a></h3>
 <img src="assets/badges/smash-portable-version.svg" alt="version: v1.0.0">
 <img src="assets/badges/smash-portable-downloads.svg" alt="downloads: 1">
-<img src="assets/badges/smash-portable-updated.svg" alt="updated: 13 days ago">
+<img src="assets/badges/smash-portable-updated.svg" alt="updated: 2 weeks ago">
 <img src="assets/badges/smash-portable-runs-on.svg" alt="runs on: Windows">
 </td>
 </tr>
