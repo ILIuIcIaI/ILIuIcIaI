@@ -5,7 +5,7 @@
 <br><br>
 
 <!-- stats:start -->
-<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: 5 days ago, projects: 7, releases: 28, commits: 107, downloads: 104, releases this month: 4, on github for: 2 months"></a>
+<a href="https://github.com/ILIuIcIaI?tab=repositories"><img src="assets/badges/stats-grid.svg" alt="from: Germany, followers: 1, stars: 0, last active: 5 days ago, projects: 7, releases: 28, commits: 107, downloads: 105, releases this month: 4, on github for: 2 months"></a>
 <!-- stats:end -->
 
 <br><br>
